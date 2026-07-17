@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SymbolSearchPersistentStateComponent">
+    <option name="entries">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/androidTest/java/com/abhijeetcomposecommerce/ExampleInstrumentedTest.kt">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1784272633246" />
+                  <option name="hash" value="1379517062" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="RunWith" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/androidTest/java/com/abhijeetcomposecommerce/ExampleInstrumentedTest.kt" />
+                    <option name="startLine" value="16" />
+                    <option name="endLine" value="24" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="useAppContext" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/androidTest/java/com/abhijeetcomposecommerce/ExampleInstrumentedTest.kt" />
+                    <option name="startLine" value="18" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="23" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/MainActivity.kt">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1784272633711" />
+                  <option name="hash" value="-507265416" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="MainActivity" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/MainActivity.kt" />
+                    <option name="startLine" value="16" />
+                    <option name="endLine" value="31" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="onCreate" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/MainActivity.kt" />
+                    <option name="startLine" value="17" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="30" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Greeting" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/MainActivity.kt" />
+                    <option name="startLine" value="33" />
+                    <option name="endLine" value="39" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="showBackground" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/MainActivity.kt" />
+                    <option name="startLine" value="41" />
+                    <option name="endLine" value="47" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/ui/theme/Color.kt">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1784272633557" />
+                  <option name="hash" value="-860766328" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/ui/theme/Theme.kt">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1784272633731" />
+                  <option name="hash" value="-924460269" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="ComposeCommerceTheme" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/ui/theme/Theme.kt" />
+                    <option name="startLine" value="36" />
+                    <option name="endLine" value="58" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/abhijeetcomposecommerce/ui/theme/Type.kt">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1784272633562" />
+                  <option name="hash" value="2072742464" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/test/java/com/abhijeetcomposecommerce/ExampleUnitTest.kt">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1784272633233" />
+                  <option name="hash" value="-1131869314" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="ExampleUnitTest" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/test/java/com/abhijeetcomposecommerce/ExampleUnitTest.kt" />
+                    <option name="startLine" value="12" />
+                    <option name="endLine" value="17" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="addition_isCorrect" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/app/src/test/java/com/abhijeetcomposecommerce/ExampleUnitTest.kt" />
+                    <option name="startLine" value="13" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="16" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="kt" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
